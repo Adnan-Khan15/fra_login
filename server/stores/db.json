@@ -1,0 +1,38 @@
+{
+  "users": [
+    {
+      "id": "UsYp0QjW589YEEYRAITch",
+      "name": "Adnan Khan",
+      "email": "adnan@gmail.com",
+      "passwordHash": "$2b$12$n9joyhvgQRIblP7Ctf3j6uUJ02KLQRgkP80PUQy7oeBeICRcGmCti",
+      "verified": false,
+      "createdAt": 1765106438449
+    },
+    {
+      "id": "KIv8GT3eQxMbvKnF9076i",
+      "name": "Adnan Khan",
+      "email": "adnkhn0@gmail.com",
+      "passwordHash": "$2b$12$bcmsbtOn4FJwrX71wNHdpeWjXqPWDeVMZWKm.1.hmlIUVn/.tnLA.",
+      "verified": true,
+      "createdAt": 1765106471941
+    },
+    {
+      "id": "vDQfGRxt4_pFN9hk4Hfoh",
+      "name": "Adnan Khan",
+      "email": "adnanxkhanx150405@gmail.com",
+      "passwordHash": "$2b$12$920tVJ6w1Utq/I.beZKE8OfhJeRRe4fFKRsP.JD2UdLq2zqLBBMIu",
+      "verified": true,
+      "createdAt": 1765107300393,
+      "resetToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ2RFFmR1J4dDRfcEZOOWhrNEhmb2giLCJpYXQiOjE3NjUxMDczODIsImV4cCI6MTc2NTExMDk4Mn0.dJ5HKR5hLwKO7_J5_HukWmP0A2IAteNGJoopPAfdYwY",
+      "resetTokenExpires": 1765110982435
+    },
+    {
+      "id": "-OcdfjMyQv50xhgv0m1P8",
+      "name": "ABC",
+      "email": "ABC@GMAIL.COM",
+      "passwordHash": "$2b$12$Cy9o9WW2VzspPTRKITtL3eQ.Ow80cLvspi3lnJX7rdHxblQzUjQZy",
+      "verified": true,
+      "createdAt": 1765108450817
+    }
+  ]
+}
